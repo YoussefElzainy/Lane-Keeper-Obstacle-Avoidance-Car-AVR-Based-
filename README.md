@@ -2,6 +2,10 @@
 
 An ATmega32A-based car that stays within a lane and avoids obstacles. Final project of the Embedded Systems Diploma at Telecom Egypt Training Sector.
 
+## Overview Diagram
+
+![Lane Keeper and Obstacle Avoidance Car overview diagram](docs/overview.png)
+
 ## Operation
 
 - Two IR sensors detect the lane markings and trigger a correction state machine.
